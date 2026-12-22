@@ -1,0 +1,12 @@
+# Personal data created by the trackers — never publish these
+expenses.csv
+applications.csv
+
+# Secrets / local config
+.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
