@@ -1,0 +1,5 @@
+Dec 21 09:01:01 server sshd: Failed password for admin from 203.0.113.10 port 22
+Dec 21 09:01:05 server sshd: Failed password for admin from 203.0.113.10 port 22
+Dec 21 09:01:09 server sshd: Failed password for root from 203.0.113.10 port 22
+Dec 21 09:02:00 server sshd: Accepted password for user from 198.51.100.5 port 22
+Dec 21 09:03:00 server sshd: Failed password for user from 198.51.100.9 port 22
